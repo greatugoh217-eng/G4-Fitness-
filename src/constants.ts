@@ -4,146 +4,118 @@
  */
 
 export const BUSINESS_INFO = {
-  name: "G4 Fitness Center",
-  shortName: "G4 Fitness",
-  location: "House 19 Sam, Olukayode Street, Akure 340212, Ondo, Nigeria",
-  phone: "09068241494",
-  whatsapp: "2349068241494",
-  email: "info@g4fitness.com.ng",
-  mapsLink: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m1m2!1s0x10478ffa8d8e8b91%3A0x6b8f8d8e8b91!2sAkure!5e0!3m2!1sen!2sng!4v1620312345678!5m2!1sen!2sng",
-  whatsappLink: "https://wa.me/2349068241494?text=I%20would%20like%20to%20get%20a%20gym%20membership%20today",
+  name: "I AM FIT Gym",
+  shortName: "I AM FIT",
+  location: "12 P.S.S.D.C Rd, Magodo Phase 2, Ikeja, Lagos",
+  phone: "0916 997 6308",
+  whatsapp: "2349169976308",
+  email: "info@iamfitmagodo.com",
+  mapsLink: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.2662095906233!2d3.3768!3d6.6138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b9278f3c4c9b9%3A0x1d3b9278f3c4c9b9!2sMagodo%20Phase%202!5e0!3m2!1sen!2sng!4v1620312345678!5m2!1sen!2sng",
+  whatsappLink: "https://wa.me/2349169976308?text=Hello%20I%20AM%20FIT%20Gym,%20I%20would%20like%20to%20get%20a%20membership%20with%20your%20gym%20today.",
 };
 
 export const SERVICES = [
   {
-    title: "Weight Training",
-    description: "Build serious muscle and strength with our professional-grade free weights and machines.",
-    icon: "Dumbbell",
-  },
-  {
-    title: "Cardio Training",
-    description: "Boost your endurance and heart health with high-end treadmills, rowers, and bikes.",
-    icon: "Activity",
+    title: "Boxing & MMA",
+    description: "Unleash your inner warrior with our gritty boxing sessions and high-intensity combat training.",
+    icon: "ShieldAlert",
   },
   {
     title: "Personal Training",
-    description: "One-on-one coaching tailored specifically to your body type and fitness goals.",
+    description: "Tailored coaching from Lagos's most educated fitness experts to fast-track your results.",
     icon: "UserCheck",
   },
   {
-    title: "Muscle Building",
-    description: "Structured programs designed for hypertrophy and aesthetic physique development.",
-    icon: "Zap",
+    title: "Healthy Juice Bar",
+    description: "Refuel with our signature 'AM FIT Orange' and other fresh, cold-pressed nutrients.",
+    icon: "Coffee",
   },
   {
-    title: "Weight Loss Coaching",
-    description: "Science-backed nutrition and exercise plans to help you shed fat and keep it off.",
-    icon: "Scale",
+    title: "Weight Training",
+    description: "Modern equipment for serious builders. No excuses, just gains in an urban environment.",
+    icon: "Dumbbell",
   },
   {
-    title: "Group Classes",
-    description: "Energetic sessions led by experts to keep you motivated and accountable.",
+    title: "Cardio Hustle",
+    description: "Endurance training designed for the high-energy pace of Lagos life.",
+    icon: "Activity",
+  },
+  {
+    title: "Group Energy",
+    description: "Join the tribe in our legendary group sessions with urban graffiti-style vibes.",
     icon: "Users",
   },
   {
-    title: "Nutrition Advice",
-    description: "Personalized meal planning to fuel your workouts and recovery.",
-    icon: "Apple",
+    title: "Stretching Area",
+    description: "Dedicated recovery zones to ensure you're always ready for the next workout.",
+    icon: "StretchHorizontal",
   },
   {
-    title: "Stretching & Recovery",
-    description: "Optimize your performance and prevent injury with guided mobility sessions.",
-    icon: "StretchHorizontal",
+    title: "Nutrition Plans",
+    description: "Urban meal prepping advice to stay fit while dominating the Lagos hustle.",
+    icon: "Apple",
   },
 ];
 
 export const MEMBERSHIP_PLANS = [
   {
-    name: "Daily Pass",
-    price: "1,500",
-    period: "Day",
-    features: ["Full gym access", "One-time entry", "Locker access", "Qualified trainers"],
+    name: "Basic",
+    price: "25,000",
+    period: "Month",
+    features: ["Gym floor access", "Locker access", "Qualified trainers", "Standard hours"],
     highlight: false,
   },
   {
-    name: "Basic Plan",
-    price: "15,000",
+    name: "Pro",
+    price: "40,000",
     period: "Month",
-    features: ["All-day access", "Locker usage", "Standard equipment", "Fitness assessment"],
-    highlight: false,
-  },
-  {
-    name: "Standard Plan",
-    price: "20,000",
-    period: "Month",
-    features: ["All-day access", "Locker usage", "Group classes", "1x PT session/month", "Fitness assessment"],
+    features: ["All-day access", "Group classes", "1x Personal training session", "Juice bar discount"],
     highlight: true,
   },
   {
-    name: "Premium Plan",
-    price: "35,000",
+    name: "Elite",
+    price: "75,000",
     period: "Month",
-    features: ["All-day access", "Dedicated locker", "Unlimited classes", "4x PT sessions/month", "Nutrition plan"],
+    features: ["All-day access", "dedicated locker", "Unlimited PT sessions", "Free 'AM FIT Orange' daily"],
     highlight: false,
   },
 ];
 
 export const TRAINERS = [
   {
-    name: "Coach David",
-    role: "Strength Coach",
-    specialty: "Bodybuilding & Powerlifting",
-    image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop",
+    name: "Coach Tobi",
+    role: "Head Specialist",
+    specialty: "Boxing & Tactical Strength",
+    image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=800&auto=format&fit=crop",
   },
   {
-    name: "Coach Sarah",
-    role: "Cardio Specialist",
-    specialty: "HIIT & Weight Loss",
+    name: "Coach Ife",
+    role: "Elite Sculptor",
+    specialty: "Weight Loss & Aesthetics",
     image: "https://images.unsplash.com/photo-1594911772125-07fc7a2d8d9f?q=80&w=800&auto=format&fit=crop",
   },
   {
-    name: "Coach Emeka",
-    role: "Nutrition Coach",
-    specialty: "Meal Planning & Wellness",
+    name: "Coach Chidi",
+    role: "Energy Lead",
+    specialty: "HIIT & Urban Cardio",
     image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop",
-  },
-  {
-    name: "Coach Joy",
-    role: "Personal Trainer",
-    specialty: "Female Fitness & Toning",
-    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800&auto=format&fit=crop",
   },
 ];
 
 export const REVIEWS = [
   {
-    name: "Ayodele O.",
-    text: "The best gym in Akure. Clean environment and solid equipment.",
+    name: "Olakunle S.",
+    text: "Stamina improved by 40% in one week! The energy here is infectious.",
     rating: 5,
   },
   {
-    name: "Nathy N.",
-    text: "Very professional trainers and affordable packages.",
+    name: "Blessing R.",
+    text: "Well-educated coaches and the graffiti walls make every session a movie.",
     rating: 5,
   },
   {
-    name: "Victor A.",
-    text: "Perfect place for weight loss and muscle gain.",
-    rating: 5,
-  },
-  {
-    name: "Deborah K.",
-    text: "Motivating atmosphere and quality machines.",
-    rating: 5,
-  },
-  {
-    name: "Tolu M.",
-    text: "Good location, great people, amazing results.",
-    rating: 5,
-  },
-  {
-    name: "Samuel E.",
-    text: "I’ve been here for months and love the progress.",
+    name: "Emeka J.",
+    text: "Best gym in Magodo. The healthy juice bar is exactly what I needed after training.",
     rating: 5,
   },
 ];
@@ -151,32 +123,24 @@ export const REVIEWS = [
 export const FAQS = [
   {
     q: "How much is membership?",
-    a: "Our monthly plans range from ₦15,000 for Basic to ₦35,000 for Premium. We also have a daily pass for ₦1,500.",
+    a: "Our monthly plans start from ₦25,000 for Basic access. We offer Pro and Elite tiers for more features.",
   },
   {
-    q: "Do you offer personal training?",
-    a: "Yes! We have certified trainers available for one-on-one sessions tailored to your specific goals.",
+    q: "Do you have a juice bar?",
+    a: "Yes! Our 'AM FIT' Juice Bar serves fresh, cold-pressed juices to help you refuel instantly.",
   },
   {
-    q: "Is there a daily pass?",
-    a: "Yes, you can pay ₦1,500 for a single day of full access to our facilities.",
+    q: "Are the coaches certified?",
+    a: "Absolutely. Our coaches are highy educated and specialized in boxing, strength, and urban fitness.",
   },
   {
-    q: "Do beginners join?",
-    a: "Absolutely! We welcome all fitness levels and provide guidance to ensure beginners train safely and effectively.",
-  },
-  {
-    q: "Do you have female trainers?",
-    a: "Yes, we have female coaches who specialize in various fitness disciplines including toning and weight loss.",
+    q: "Do you offer boxing sessions?",
+    a: "Yes, boxing is one of our flagship services with dedicated training areas and expert coaches.",
   },
 ];
 
 export const OPENING_HOURS = [
-  { day: "Monday", hours: "07:00 AM – 09:00 PM" },
-  { day: "Tuesday", hours: "07:00 AM – 09:00 PM" },
-  { day: "Wednesday", hours: "07:00 AM – 09:00 PM" },
-  { day: "Thursday", hours: "07:00 AM – 09:00 PM" },
-  { day: "Friday", hours: "07:00 AM – 09:00 PM" },
-  { day: "Saturday", hours: "08:00 AM – 09:00 PM" },
-  { day: "Sunday", hours: "Closed" },
+  { day: "Mon–Fri", hours: "06:30 AM – 09:30 PM" },
+  { day: "Saturday", hours: "08:00 AM – 06:00 PM" },
+  { day: "Sunday", hours: "10:00 AM – 04:00 PM" },
 ];

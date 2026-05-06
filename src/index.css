@@ -36,3 +36,21 @@
 body {
   @apply bg-black text-white antialiased overflow-x-hidden;
 }
+
+/* Dusk and Magenta theme color overrides */
+.text-magenta {
+  color: #ff00ff;
+}
+.bg-magenta {
+  background-color: #ff00ff;
+}
+.border-magenta {
+  border-color: #ff00ff;
+}
+.shadow-magenta {
+  --tw-shadow-color: rgba(255, 0, 255, 0.4);
+  --tw-shadow: var(--tw-shadow-lookup);
+}
+.accent-dusk {
+  color: #fb923c; /* Orange dusk */
+}
