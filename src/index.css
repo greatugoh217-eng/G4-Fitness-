@@ -4,6 +4,8 @@
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --animate-gradient-x: gradient-x 15s ease infinite;
+  --color-teal-500: #14b8a6;
+  --color-teal-400: #2dd4bf;
 }
 
 @keyframes gradient-x {
